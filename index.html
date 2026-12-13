@@ -72,4 +72,17 @@ var hero=document.getElementById('hero'),sb=document.getElementById('sticky');
 new IntersectionObserver(function(es){var x=es[0];var show=!x.isIntersecting&&x.boundingClientRect.top<0;sb.classList.toggle('translate-y-full',!show);sb.classList.toggle('translate-y-0',show);sb.setAttribute('aria-hidden',!show)}).observe(hero);
 })();
 </script>
+<script>
+(function(){try{
+var K=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','sck','src','fbclid'],S='mqf_rastreio',d={},q=new URLSearchParams(location.search),veio={},tem=false;
+K.forEach(function(k){var v=q.get(k);if(v){veio[k]=v;tem=true;}});
+try{if(tem){sessionStorage.setItem(S,JSON.stringify(veio));}else{d=JSON.parse(sessionStorage.getItem(S)||'{}')||{};}}catch(x){}
+if(tem)d=veio;
+function poe(a){try{var u=new URL(a.href);if(u.hostname!=='pay.cakto.com.br')return;var mudou=false;
+K.forEach(function(k){if(d[k]&&!u.searchParams.has(k)){u.searchParams.set(k,d[k]);mudou=true;}});if(mudou)a.href=u.toString();}catch(x){}}
+function todos(){if(!Object.keys(d).length)return;var l=document.querySelectorAll('a[href*="pay.cakto.com.br"]');for(var i=0;i<l.length;i++)poe(l[i]);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',todos);else todos();
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href*="pay.cakto.com.br"]');if(a&&Object.keys(d).length)poe(a);},true);
+}catch(x){}})();
+</script>
 </body></html>
