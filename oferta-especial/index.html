@@ -24,12 +24,12 @@
         offer-id="she4xmu"
         app-base-url="https://app.cakto.com.br"
         offer-type="upsell"
-        upsell-reject-url="https://wellitonproo-dotcom.github.io/mapas-que-falam/so-hoje/"   
+        upsell-reject-url="https://mapasquefalam.com.br/so-hoje/"   
       >
         Sim, quero as 60 conversas com áudio por R$ 47
       </cakto-upsell-accept>
       <cakto-upsell-reject
-        upsell-reject-url="https://wellitonproo-dotcom.github.io/mapas-que-falam/so-hoje/"       
+        upsell-reject-url="https://mapasquefalam.com.br/so-hoje/"       
       >
         Não, obrigado. Vou ficar só com os mapas
       </cakto-upsell-reject>
@@ -55,4 +55,5 @@ bar.onclick=function(ev){if(!a.duration)return;var r=bar.getBoundingClientRect()
 bar.onkeydown=function(ev){if(ev.key==='ArrowRight')a.currentTime+=5;if(ev.key==='ArrowLeft')a.currentTime-=5};
 })();
 </script>
+<script>fbq('trackCustom','VerUpsell');</script>
 </body></html>
